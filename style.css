@@ -1,0 +1,36 @@
+.head{
+    background-color: bisque;
+    height: 200px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.one{
+    background-color: black;
+    height: 100px;
+}
+
+.one ul{
+    list-style: none;
+    display: flex;
+}
+
+.one ul li{
+    margin: 10px;
+    margin-top: 40px;
+}
+
+.one ul li a{
+    text-decoration: none;
+    color: white;
+}
+
+
+h1{
+    margin-left: 30px;
+}
+
+p{
+    /* color: aqua; */
+    margin-left: 30px;
+}
